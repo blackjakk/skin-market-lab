@@ -1,5 +1,5 @@
 {
- "t": 1795939036656,
+ "t": 1795985630105,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,49 +18,51 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Kilowatt Case",
-    "primary": 0.09,
-    "witnessed": 0.09,
-    "devLog": 0,
-    "ok": true
-   },
-   {
-    "name": "Gallery Case",
-    "primary": 0.62,
-    "witnessed": 0.62,
-    "devLog": 0,
-    "ok": true
-   },
-   {
     "name": "AK-47 | Redline (Field-Tested)",
-    "primary": 27.8,
-    "witnessed": 27.8,
-    "devLog": 0,
-    "ok": true
+    "primary": 36.83,
+    "witnessed": 25.82,
+    "devLog": -0.355,
+    "ok": false
    },
    {
     "name": "AWP | Asiimov (Field-Tested)",
-    "primary": 95.19,
-    "witnessed": 95.19,
-    "devLog": 0,
-    "ok": true
+    "primary": 100.19,
+    "witnessed": 121.57,
+    "devLog": 0.193,
+    "ok": false
    },
    {
     "name": "M4A1-S | Printstream (Field-Tested)",
-    "primary": 181.23,
-    "witnessed": 181.23,
-    "devLog": 0,
+    "primary": 144.45,
+    "witnessed": 151.19,
+    "devLog": 0.046,
     "ok": true
    },
    {
     "name": "Desert Eagle | Printstream (Field-Tested)",
-    "primary": 34.31,
-    "witnessed": 34.31,
-    "devLog": 0,
+    "primary": 32.43,
+    "witnessed": 32.7,
+    "devLog": 0.008,
     "ok": true
+   },
+   {
+    "name": "AK-47 | Asiimov (Field-Tested)",
+    "primary": 38.96,
+    "witnessed": 41.99,
+    "devLog": 0.075,
+    "ok": true
+   },
+   {
+    "name": "AK-47 | Vulcan (Field-Tested)",
+    "primary": 150.21,
+    "witnessed": 179.93,
+    "devLog": 0.181,
+    "ok": false
    }
   ]
  },
- "reasons": [],
- "verdict": "ATTESTED"
+ "reasons": [
+  "3 independently sampled prices diverge >12% from the primary's marks"
+ ],
+ "verdict": "MISMATCH"
 }
