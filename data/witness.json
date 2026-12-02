@@ -1,11 +1,11 @@
 {
- "t": 1796094649181,
+ "t": 1796182485704,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
   "series": {
-   "publishedDays": 129,
-   "rederivedDays": 129,
+   "publishedDays": 131,
+   "rederivedDays": 131,
    "mismatchedDays": 0
   },
   "weightsMatch": true,
@@ -18,51 +18,49 @@
   "methodology": true,
   "observations": [
    {
-    "name": "AK-47 | Vulcan (Field-Tested)",
-    "primary": 251.52,
-    "witnessed": 148.39,
-    "devLog": -0.528,
-    "ok": false
-   },
-   {
-    "name": "AK-47 | Slate (Factory New)",
-    "primary": 15.01,
-    "witnessed": 19.08,
-    "devLog": 0.24,
-    "ok": false
-   },
-   {
-    "name": "AWP | Wildfire (Field-Tested)",
-    "primary": 40.97,
-    "witnessed": 36.67,
-    "devLog": -0.111,
-    "ok": true
-   },
-   {
-    "name": "M4A1-S | Hyper Beast (Field-Tested)",
-    "primary": 122.67,
-    "witnessed": 120.32,
-    "devLog": -0.019,
-    "ok": true
-   },
-   {
     "name": "USP-S | Kill Confirmed (Field-Tested)",
-    "primary": 61.98,
-    "witnessed": 60.31,
-    "devLog": -0.027,
+    "primary": 61.09,
+    "witnessed": 61.09,
+    "devLog": 0,
     "ok": true
    },
    {
     "name": "★ Karambit | Doppler (Factory New)",
-    "primary": 1251.02,
+    "primary": 1200,
     "witnessed": 1200,
-    "devLog": -0.042,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "★ M9 Bayonet | Doppler (Factory New)",
+    "primary": 750,
+    "witnessed": 750,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "★ Bayonet | Tiger Tooth (Factory New)",
+    "primary": 269.45,
+    "witnessed": 269.45,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Operation Bravo Case",
+    "primary": 65.56,
+    "witnessed": 65.56,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "CS:GO Weapon Case",
+    "primary": 103.33,
+    "witnessed": 103.42,
+    "devLog": 0.001,
     "ok": true
    }
   ]
  },
- "reasons": [
-  "2 independently sampled prices diverge >12% from the primary's marks"
- ],
- "verdict": "MISMATCH"
+ "reasons": [],
+ "verdict": "ATTESTED"
 }
