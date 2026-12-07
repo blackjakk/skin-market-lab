@@ -1,11 +1,11 @@
 {
- "t": 1796590544177,
+ "t": 1796633806503,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
   "series": {
-   "publishedDays": 135,
-   "rederivedDays": 135,
+   "publishedDays": 136,
+   "rederivedDays": 136,
    "mismatchedDays": 0
   },
   "weightsMatch": true,
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Falchion Case",
-    "primary": 1.63,
-    "witnessed": 1.62,
-    "devLog": -0.006,
-    "ok": true
-   },
-   {
-    "name": "Shadow Case",
-    "primary": 1.59,
-    "witnessed": 1.61,
-    "devLog": 0.013,
-    "ok": true
-   },
-   {
     "name": "Revolver Case",
-    "primary": 2.78,
-    "witnessed": 2.75,
-    "devLog": -0.011,
+    "primary": 2.94,
+    "witnessed": 3.01,
+    "devLog": 0.024,
     "ok": true
    },
    {
     "name": "Operation Wildfire Case",
-    "primary": 2.71,
-    "witnessed": 2.77,
-    "devLog": 0.022,
+    "primary": 2.79,
+    "witnessed": 2.93,
+    "devLog": 0.049,
     "ok": true
    },
    {
     "name": "Gamma Case",
-    "primary": 2.92,
-    "witnessed": 3.03,
-    "devLog": 0.037,
+    "primary": 3.16,
+    "witnessed": 3.19,
+    "devLog": 0.009,
     "ok": true
    },
    {
     "name": "Gamma 2 Case",
-    "primary": 2.96,
-    "witnessed": 3.04,
-    "devLog": 0.027,
+    "primary": 3.13,
+    "witnessed": 3.22,
+    "devLog": 0.028,
+    "ok": true
+   },
+   {
+    "name": "Glove Case",
+    "primary": 9.59,
+    "witnessed": 9.68,
+    "devLog": 0.009,
+    "ok": true
+   },
+   {
+    "name": "Spectrum Case",
+    "primary": 3.81,
+    "witnessed": 3.92,
+    "devLog": 0.028,
     "ok": true
    }
   ]
