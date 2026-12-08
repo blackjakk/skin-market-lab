@@ -678,3 +678,5 @@
 {"t":1796580557028,"src":"steam","price":145.78,"lowest":151.42,"vol":6}
 {"t":1796603455372,"src":"steam","price":162.16,"lowest":151.42,"vol":4}
 {"t":1796651195798,"src":"steam","price":151.45,"lowest":159.77,"vol":6}
+{"t":1796704658255,"src":"steam","price":158,"lowest":159.57,"vol":6}
+{"t":1796704658625,"src":"skinport","price":138.61,"vol":6,"sp30":143.4}
