@@ -1,11 +1,11 @@
 {
- "t": 1796873961874,
+ "t": 1796945544819,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
   "series": {
-   "publishedDays": 138,
-   "rederivedDays": 138,
+   "publishedDays": 139,
+   "rederivedDays": 139,
    "mismatchedDays": 0
   },
   "weightsMatch": true,
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Prisma Case",
-    "primary": 0.94,
-    "witnessed": 0.93,
-    "devLog": -0.011,
-    "ok": true
-   },
-   {
-    "name": "Prisma 2 Case",
-    "primary": 0.94,
-    "witnessed": 0.85,
-    "devLog": -0.101,
-    "ok": true
-   },
-   {
-    "name": "CS20 Case",
-    "primary": 0.67,
-    "witnessed": 0.66,
-    "devLog": -0.015,
-    "ok": true
-   },
-   {
     "name": "Shattered Web Case",
     "primary": 4.23,
-    "witnessed": 4.23,
-    "devLog": 0,
+    "witnessed": 4.31,
+    "devLog": 0.019,
     "ok": true
    },
    {
     "name": "Fracture Case",
-    "primary": 0.31,
+    "primary": 0.32,
     "witnessed": 0.31,
-    "devLog": 0,
+    "devLog": -0.032,
     "ok": true
    },
    {
     "name": "Operation Broken Fang Case",
-    "primary": 5.95,
-    "witnessed": 6.03,
-    "devLog": 0.013,
+    "primary": 6.07,
+    "witnessed": 5.93,
+    "devLog": -0.023,
+    "ok": true
+   },
+   {
+    "name": "Snakebite Case",
+    "primary": 0.33,
+    "witnessed": 0.32,
+    "devLog": -0.031,
+    "ok": true
+   },
+   {
+    "name": "Operation Riptide Case",
+    "primary": 6.97,
+    "witnessed": 6.8,
+    "devLog": -0.025,
+    "ok": true
+   },
+   {
+    "name": "Dreams & Nightmares Case",
+    "primary": 0.78,
+    "witnessed": 0.8,
+    "devLog": 0.025,
     "ok": true
    }
   ]
