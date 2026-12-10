@@ -1,5 +1,5 @@
 {
- "t": 1796817538211,
+ "t": 1796873961874,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Clutch Case",
-    "primary": 0.39,
-    "witnessed": 0.39,
-    "devLog": 0,
-    "ok": true
-   },
-   {
-    "name": "Horizon Case",
-    "primary": 1.49,
-    "witnessed": 1.51,
-    "devLog": 0.013,
-    "ok": true
-   },
-   {
-    "name": "Danger Zone Case",
-    "primary": 0.94,
-    "witnessed": 0.92,
-    "devLog": -0.022,
-    "ok": true
-   },
-   {
     "name": "Prisma Case",
-    "primary": 0.97,
-    "witnessed": 0.94,
-    "devLog": -0.031,
+    "primary": 0.94,
+    "witnessed": 0.93,
+    "devLog": -0.011,
     "ok": true
    },
    {
     "name": "Prisma 2 Case",
     "primary": 0.94,
-    "witnessed": 0.95,
-    "devLog": 0.011,
+    "witnessed": 0.85,
+    "devLog": -0.101,
     "ok": true
    },
    {
     "name": "CS20 Case",
-    "primary": 0.66,
+    "primary": 0.67,
     "witnessed": 0.66,
+    "devLog": -0.015,
+    "ok": true
+   },
+   {
+    "name": "Shattered Web Case",
+    "primary": 4.23,
+    "witnessed": 4.23,
     "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Fracture Case",
+    "primary": 0.31,
+    "witnessed": 0.31,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Operation Broken Fang Case",
+    "primary": 5.95,
+    "witnessed": 6.03,
+    "devLog": 0.013,
     "ok": true
    }
   ]
