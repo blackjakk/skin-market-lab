@@ -1,5 +1,5 @@
 {
- "t": 1797004034002,
+ "t": 1797069311805,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,31 +18,10 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Snakebite Case",
-    "primary": 0.32,
-    "witnessed": 0.31,
-    "devLog": -0.032,
-    "ok": true
-   },
-   {
-    "name": "Operation Riptide Case",
-    "primary": 6.93,
-    "witnessed": 6.82,
-    "devLog": -0.016,
-    "ok": true
-   },
-   {
-    "name": "Dreams & Nightmares Case",
-    "primary": 0.81,
-    "witnessed": 0.8,
-    "devLog": -0.012,
-    "ok": true
-   },
-   {
     "name": "Recoil Case",
-    "primary": 0.21,
-    "witnessed": 0.22,
-    "devLog": 0.047,
+    "primary": 0.23,
+    "witnessed": 0.21,
+    "devLog": -0.091,
     "ok": true
    },
    {
@@ -54,9 +33,30 @@
    },
    {
     "name": "Anubis Collection Package",
-    "primary": 2.01,
-    "witnessed": 2.05,
-    "devLog": 0.02,
+    "primary": 2.09,
+    "witnessed": 2.1,
+    "devLog": 0.005,
+    "ok": true
+   },
+   {
+    "name": "Kilowatt Case",
+    "primary": 0.09,
+    "witnessed": 0.1,
+    "devLog": 0.105,
+    "ok": true
+   },
+   {
+    "name": "Gallery Case",
+    "primary": 0.53,
+    "witnessed": 0.58,
+    "devLog": 0.09,
+    "ok": true
+   },
+   {
+    "name": "AK-47 | Redline (Field-Tested)",
+    "primary": 28.49,
+    "witnessed": 27.56,
+    "devLog": -0.033,
     "ok": true
    }
   ]
