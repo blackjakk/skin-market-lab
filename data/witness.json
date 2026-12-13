@@ -1,11 +1,11 @@
 {
- "t": 1797137644784,
+ "t": 1797200190595,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
   "series": {
-   "publishedDays": 141,
-   "rederivedDays": 141,
+   "publishedDays": 142,
+   "rederivedDays": 142,
    "mismatchedDays": 0
   },
   "weightsMatch": true,
@@ -18,51 +18,49 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Kilowatt Case",
-    "primary": 0.09,
-    "witnessed": 0.1,
-    "devLog": 0.105,
-    "ok": true
-   },
-   {
-    "name": "Gallery Case",
-    "primary": 0.58,
-    "witnessed": 0.58,
+    "name": "AWP | Asiimov (Field-Tested)",
+    "primary": 110.4,
+    "witnessed": 110.4,
     "devLog": 0,
     "ok": true
    },
    {
-    "name": "AK-47 | Redline (Field-Tested)",
-    "primary": 29.4,
-    "witnessed": 27.35,
-    "devLog": -0.072,
-    "ok": true
-   },
-   {
-    "name": "AWP | Asiimov (Field-Tested)",
-    "primary": 108.01,
-    "witnessed": 99.36,
-    "devLog": -0.083,
-    "ok": true
-   },
-   {
     "name": "M4A1-S | Printstream (Field-Tested)",
-    "primary": 238.74,
-    "witnessed": 173.01,
-    "devLog": -0.322,
-    "ok": false
+    "primary": 192.72,
+    "witnessed": 192.72,
+    "devLog": 0,
+    "ok": true
    },
    {
     "name": "Desert Eagle | Printstream (Field-Tested)",
-    "primary": 34.88,
-    "witnessed": 42.83,
-    "devLog": 0.205,
-    "ok": false
+    "primary": 36.47,
+    "witnessed": 37.53,
+    "devLog": 0.029,
+    "ok": true
+   },
+   {
+    "name": "AK-47 | Asiimov (Field-Tested)",
+    "primary": 43.05,
+    "witnessed": 42.69,
+    "devLog": -0.008,
+    "ok": true
+   },
+   {
+    "name": "AK-47 | Vulcan (Field-Tested)",
+    "primary": 189.93,
+    "witnessed": 189.93,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "AK-47 | Slate (Factory New)",
+    "primary": 16.15,
+    "witnessed": 16.88,
+    "devLog": 0.044,
+    "ok": true
    }
   ]
  },
- "reasons": [
-  "2 independently sampled prices diverge >12% from the primary's marks"
- ],
- "verdict": "MISMATCH"
+ "reasons": [],
+ "verdict": "ATTESTED"
 }
