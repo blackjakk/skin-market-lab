@@ -1,5 +1,5 @@
 {
- "t": 1797410985664,
+ "t": 1797456234387,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "★ M9 Bayonet | Doppler (Factory New)",
-    "primary": 887.9,
-    "witnessed": 887.9,
-    "devLog": 0,
-    "ok": true
-   },
-   {
-    "name": "★ Bayonet | Tiger Tooth (Factory New)",
-    "primary": 300.51,
-    "witnessed": 289.93,
-    "devLog": -0.036,
-    "ok": true
-   },
-   {
     "name": "Operation Bravo Case",
-    "primary": 62.62,
-    "witnessed": 62.62,
-    "devLog": 0,
+    "primary": 59.34,
+    "witnessed": 62.37,
+    "devLog": 0.05,
     "ok": true
    },
    {
     "name": "CS:GO Weapon Case",
-    "primary": 110.74,
-    "witnessed": 111.25,
-    "devLog": 0.005,
+    "primary": 105.01,
+    "witnessed": 108.79,
+    "devLog": 0.035,
     "ok": true
    },
    {
     "name": "CS:GO Weapon Case 2",
-    "primary": 17.62,
-    "witnessed": 17.62,
-    "devLog": 0,
+    "primary": 18.99,
+    "witnessed": 18.97,
+    "devLog": -0.001,
     "ok": true
    },
    {
     "name": "CS:GO Weapon Case 3",
-    "primary": 13.26,
-    "witnessed": 12.66,
-    "devLog": -0.046,
+    "primary": 13.11,
+    "witnessed": 12.16,
+    "devLog": -0.075,
+    "ok": true
+   },
+   {
+    "name": "eSports 2013 Case",
+    "primary": 47.56,
+    "witnessed": 47.56,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "eSports 2013 Winter Case",
+    "primary": 11.85,
+    "witnessed": 12.12,
+    "devLog": 0.023,
     "ok": true
    }
   ]
