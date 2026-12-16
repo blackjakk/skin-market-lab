@@ -1,11 +1,11 @@
 {
- "t": 1797344712664,
+ "t": 1797410985664,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
   "series": {
-   "publishedDays": 144,
-   "rederivedDays": 144,
+   "publishedDays": 145,
+   "rederivedDays": 145,
    "mismatchedDays": 0
   },
   "weightsMatch": true,
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "M4A1-S | Hyper Beast (Field-Tested)",
-    "primary": 110.01,
-    "witnessed": 110.01,
-    "devLog": 0,
-    "ok": true
-   },
-   {
-    "name": "USP-S | Kill Confirmed (Field-Tested)",
-    "primary": 80.68,
-    "witnessed": 68.66,
-    "devLog": -0.161,
-    "ok": false
-   },
-   {
-    "name": "★ Karambit | Doppler (Factory New)",
-    "primary": 1344.51,
-    "witnessed": 1344.51,
-    "devLog": 0,
-    "ok": true
-   },
-   {
     "name": "★ M9 Bayonet | Doppler (Factory New)",
-    "primary": 870.8,
-    "witnessed": 870.8,
+    "primary": 887.9,
+    "witnessed": 887.9,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "★ Bayonet | Tiger Tooth (Factory New)",
-    "primary": 274.48,
-    "witnessed": 274.48,
-    "devLog": 0,
+    "primary": 300.51,
+    "witnessed": 289.93,
+    "devLog": -0.036,
     "ok": true
    },
    {
     "name": "Operation Bravo Case",
-    "primary": 61.37,
-    "witnessed": 61.89,
-    "devLog": 0.008,
+    "primary": 62.62,
+    "witnessed": 62.62,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "CS:GO Weapon Case",
+    "primary": 110.74,
+    "witnessed": 111.25,
+    "devLog": 0.005,
+    "ok": true
+   },
+   {
+    "name": "CS:GO Weapon Case 2",
+    "primary": 17.62,
+    "witnessed": 17.62,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "CS:GO Weapon Case 3",
+    "primary": 13.26,
+    "witnessed": 12.66,
+    "devLog": -0.046,
     "ok": true
    }
   ]
