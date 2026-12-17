@@ -1,5 +1,5 @@
 {
- "t": 1797489449511,
+ "t": 1797515194754,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,17 +18,10 @@
   "methodology": true,
   "observations": [
    {
-    "name": "CS:GO Weapon Case 2",
-    "primary": 18.79,
-    "witnessed": 18.92,
-    "devLog": 0.007,
-    "ok": true
-   },
-   {
     "name": "CS:GO Weapon Case 3",
-    "primary": 12.99,
-    "witnessed": 12.86,
-    "devLog": -0.01,
+    "primary": 12.12,
+    "witnessed": 12.12,
+    "devLog": 0,
     "ok": true
    },
    {
@@ -40,23 +33,30 @@
    },
    {
     "name": "eSports 2013 Winter Case",
-    "primary": 12.65,
-    "witnessed": 12.65,
+    "primary": 12.77,
+    "witnessed": 12.77,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "eSports 2014 Summer Case",
-    "primary": 13.19,
-    "witnessed": 13.19,
+    "primary": 12.98,
+    "witnessed": 12.98,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "Winter Offensive Weapon Case",
-    "primary": 11.01,
-    "witnessed": 11.15,
-    "devLog": 0.013,
+    "primary": 11.08,
+    "witnessed": 11.08,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Operation Phoenix Weapon Case",
+    "primary": 3.78,
+    "witnessed": 3.78,
+    "devLog": 0,
     "ok": true
    }
   ]
