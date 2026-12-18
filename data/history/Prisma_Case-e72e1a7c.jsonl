@@ -704,3 +704,5 @@
 {"t":1797554855406,"src":"steam","price":1.1,"lowest":1.1,"vol":7302}
 {"t":1797587299570,"src":"steam","price":1.1,"lowest":1.01,"vol":7028}
 {"t":1797616205564,"src":"steam","price":1.08,"lowest":1.08,"vol":7203}
+{"t":1797632264643,"src":"steam","price":1.2,"lowest":1.21,"vol":6714}
+{"t":1797632265065,"src":"skinport","price":0.74,"vol":934,"sp30":0.64}
