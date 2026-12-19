@@ -1,5 +1,5 @@
 {
- "t": 1797700720348,
+ "t": 1797716452581,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Operation Vanguard Weapon Case",
-    "primary": 4.61,
-    "witnessed": 4.58,
-    "devLog": -0.007,
-    "ok": true
-   },
-   {
     "name": "Chroma Case",
-    "primary": 5.01,
-    "witnessed": 4.56,
-    "devLog": -0.094,
+    "primary": 4.29,
+    "witnessed": 4.53,
+    "devLog": 0.054,
     "ok": true
    },
    {
     "name": "Chroma 2 Case",
-    "primary": 3.62,
-    "witnessed": 3.69,
-    "devLog": 0.019,
-    "ok": true
-   },
-   {
-    "name": "Chroma 3 Case",
-    "primary": 3.45,
-    "witnessed": 3.2,
-    "devLog": -0.075,
-    "ok": true
-   },
-   {
-    "name": "Falchion Case",
-    "primary": 1.35,
-    "witnessed": 1.35,
+    "primary": 3.84,
+    "witnessed": 3.84,
     "devLog": 0,
     "ok": true
    },
    {
+    "name": "Chroma 3 Case",
+    "primary": 3.36,
+    "witnessed": 3.38,
+    "devLog": 0.006,
+    "ok": true
+   },
+   {
+    "name": "Falchion Case",
+    "primary": 1.38,
+    "witnessed": 1.37,
+    "devLog": -0.007,
+    "ok": true
+   },
+   {
     "name": "Shadow Case",
-    "primary": 1.76,
-    "witnessed": 1.73,
-    "devLog": -0.017,
+    "primary": 1.75,
+    "witnessed": 1.77,
+    "devLog": 0.011,
+    "ok": true
+   },
+   {
+    "name": "Revolver Case",
+    "primary": 2.69,
+    "witnessed": 2.7,
+    "devLog": 0.004,
     "ok": true
    }
   ]
