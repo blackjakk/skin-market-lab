@@ -1,5 +1,5 @@
 {
- "t": 1797950266248,
+ "t": 1797982366909,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,44 +18,44 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Spectrum 2 Case",
-    "primary": 3.08,
-    "witnessed": 3.09,
-    "devLog": 0.003,
+    "name": "Operation Hydra Case",
+    "primary": 31.92,
+    "witnessed": 31.96,
+    "devLog": 0.001,
     "ok": true
    },
    {
-    "name": "Operation Hydra Case",
-    "primary": 34.05,
-    "witnessed": 28.88,
-    "devLog": -0.165,
-    "ok": false
-   },
-   {
     "name": "Clutch Case",
-    "primary": 0.41,
-    "witnessed": 0.41,
+    "primary": 0.43,
+    "witnessed": 0.43,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "Horizon Case",
-    "primary": 1.48,
+    "primary": 1.51,
     "witnessed": 1.52,
-    "devLog": 0.027,
+    "devLog": 0.007,
     "ok": true
    },
    {
     "name": "Danger Zone Case",
-    "primary": 1.18,
-    "witnessed": 1.17,
-    "devLog": -0.009,
+    "primary": 1.19,
+    "witnessed": 1.2,
+    "devLog": 0.008,
     "ok": true
    },
    {
     "name": "Prisma Case",
-    "primary": 1.19,
+    "primary": 1.2,
     "witnessed": 1.21,
+    "devLog": 0.008,
+    "ok": true
+   },
+   {
+    "name": "Prisma 2 Case",
+    "primary": 1.2,
+    "witnessed": 1.22,
     "devLog": 0.017,
     "ok": true
    }
