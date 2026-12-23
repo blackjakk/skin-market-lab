@@ -1,5 +1,5 @@
 {
- "t": 1798007560857,
+ "t": 1798035698747,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,17 +18,10 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Horizon Case",
-    "primary": 1.54,
-    "witnessed": 1.62,
-    "devLog": 0.051,
-    "ok": true
-   },
-   {
     "name": "Danger Zone Case",
     "primary": 1.2,
-    "witnessed": 1.21,
-    "devLog": 0.008,
+    "witnessed": 1.22,
+    "devLog": 0.017,
     "ok": true
    },
    {
@@ -41,22 +34,29 @@
    {
     "name": "Prisma 2 Case",
     "primary": 1.22,
-    "witnessed": 1.21,
-    "devLog": -0.008,
+    "witnessed": 1.22,
+    "devLog": 0,
     "ok": true
    },
    {
     "name": "CS20 Case",
     "primary": 0.94,
-    "witnessed": 0.93,
-    "devLog": -0.011,
+    "witnessed": 0.9,
+    "devLog": -0.043,
     "ok": true
    },
    {
     "name": "Shattered Web Case",
     "primary": 4.37,
-    "witnessed": 4.39,
-    "devLog": 0.005,
+    "witnessed": 4.32,
+    "devLog": -0.012,
+    "ok": true
+   },
+   {
+    "name": "Fracture Case",
+    "primary": 0.4,
+    "witnessed": 0.4,
+    "devLog": 0,
     "ok": true
    }
   ]
