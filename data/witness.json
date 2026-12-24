@@ -1,5 +1,5 @@
 {
- "t": 1798094611966,
+ "t": 1798122211139,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,17 +18,10 @@
   "methodology": true,
   "observations": [
    {
-    "name": "CS20 Case",
-    "primary": 0.88,
-    "witnessed": 0.88,
-    "devLog": 0,
-    "ok": true
-   },
-   {
     "name": "Shattered Web Case",
-    "primary": 4.39,
-    "witnessed": 4.44,
-    "devLog": 0.011,
+    "primary": 4.44,
+    "witnessed": 4.41,
+    "devLog": -0.007,
     "ok": true
    },
    {
@@ -40,23 +33,30 @@
    },
    {
     "name": "Operation Broken Fang Case",
-    "primary": 6.51,
-    "witnessed": 6.56,
-    "devLog": 0.008,
+    "primary": 6.52,
+    "witnessed": 6.38,
+    "devLog": -0.022,
     "ok": true
    },
    {
     "name": "Snakebite Case",
-    "primary": 0.38,
-    "witnessed": 0.37,
-    "devLog": -0.027,
+    "primary": 0.35,
+    "witnessed": 0.38,
+    "devLog": 0.082,
     "ok": true
    },
    {
     "name": "Operation Riptide Case",
-    "primary": 8.91,
-    "witnessed": 8.9,
-    "devLog": -0.001,
+    "primary": 7.89,
+    "witnessed": 8.69,
+    "devLog": 0.097,
+    "ok": true
+   },
+   {
+    "name": "Dreams & Nightmares Case",
+    "primary": 0.84,
+    "witnessed": 0.86,
+    "devLog": 0.024,
     "ok": true
    }
   ]
