@@ -1,5 +1,5 @@
 {
- "t": 1798181903043,
+ "t": 1798225220631,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,24 +18,10 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Snakebite Case",
-    "primary": 0.38,
-    "witnessed": 0.39,
-    "devLog": 0.026,
-    "ok": true
-   },
-   {
-    "name": "Operation Riptide Case",
-    "primary": 8.78,
-    "witnessed": 8.79,
-    "devLog": 0.001,
-    "ok": true
-   },
-   {
     "name": "Dreams & Nightmares Case",
-    "primary": 0.96,
-    "witnessed": 1.01,
-    "devLog": 0.051,
+    "primary": 1.04,
+    "witnessed": 1.04,
+    "devLog": 0,
     "ok": true
    },
    {
@@ -47,16 +33,30 @@
    },
    {
     "name": "Revolution Case",
-    "primary": 0.18,
+    "primary": 0.17,
     "witnessed": 0.17,
-    "devLog": -0.057,
+    "devLog": 0,
     "ok": true
    },
    {
     "name": "Anubis Collection Package",
-    "primary": 1.78,
-    "witnessed": 1.99,
-    "devLog": 0.112,
+    "primary": 2,
+    "witnessed": 2,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Kilowatt Case",
+    "primary": 0.13,
+    "witnessed": 0.13,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Gallery Case",
+    "primary": 0.72,
+    "witnessed": 0.72,
+    "devLog": 0,
     "ok": true
    }
   ]
