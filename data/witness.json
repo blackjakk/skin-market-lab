@@ -1,5 +1,5 @@
 {
- "t": 1798292623970,
+ "t": 1798323949993,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
@@ -18,45 +18,45 @@
   "methodology": true,
   "observations": [
    {
-    "name": "Anubis Collection Package",
-    "primary": 2,
-    "witnessed": 1.94,
-    "devLog": -0.03,
-    "ok": true
-   },
-   {
     "name": "Kilowatt Case",
-    "primary": 0.12,
-    "witnessed": 0.12,
+    "primary": 0.13,
+    "witnessed": 0.13,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "Gallery Case",
-    "primary": 0.78,
-    "witnessed": 0.79,
-    "devLog": 0.013,
+    "primary": 0.8,
+    "witnessed": 0.8,
+    "devLog": 0,
     "ok": true
    },
    {
     "name": "AK-47 | Redline (Field-Tested)",
-    "primary": 35.27,
-    "witnessed": 29.66,
-    "devLog": -0.173,
-    "ok": false
+    "primary": 30.09,
+    "witnessed": 28.53,
+    "devLog": -0.053,
+    "ok": true
    },
    {
     "name": "AWP | Asiimov (Field-Tested)",
-    "primary": 141,
-    "witnessed": 138.6,
-    "devLog": -0.017,
+    "primary": 131.65,
+    "witnessed": 131.65,
+    "devLog": 0,
     "ok": true
    },
    {
     "name": "M4A1-S | Printstream (Field-Tested)",
-    "primary": 210.28,
-    "witnessed": 202.2,
-    "devLog": -0.039,
+    "primary": 213.46,
+    "witnessed": 165.85,
+    "devLog": -0.252,
+    "ok": false
+   },
+   {
+    "name": "Desert Eagle | Printstream (Field-Tested)",
+    "primary": 41.81,
+    "witnessed": 39.58,
+    "devLog": -0.055,
     "ok": true
    }
   ]
