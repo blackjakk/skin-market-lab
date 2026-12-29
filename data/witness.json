@@ -1,11 +1,11 @@
 {
- "t": 1798498736599,
+ "t": 1798530014275,
  "primary": "https://blackjakk.github.io/skin-market-lab",
  "methodology": "SMLX-6",
  "checks": {
   "series": {
-   "publishedDays": 157,
-   "rederivedDays": 157,
+   "publishedDays": 158,
+   "rederivedDays": 158,
    "mismatchedDays": 0
   },
   "weightsMatch": true,
@@ -18,44 +18,44 @@
   "methodology": true,
   "observations": [
    {
-    "name": "AK-47 | Slate (Factory New)",
-    "primary": 13.54,
-    "witnessed": 13.54,
-    "devLog": 0,
-    "ok": true
-   },
-   {
-    "name": "AWP | Wildfire (Field-Tested)",
-    "primary": 47.28,
-    "witnessed": 47.28,
-    "devLog": 0,
-    "ok": true
-   },
-   {
     "name": "M4A1-S | Hyper Beast (Field-Tested)",
-    "primary": 113.32,
-    "witnessed": 113.32,
+    "primary": 126.2,
+    "witnessed": 126.2,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "USP-S | Kill Confirmed (Field-Tested)",
-    "primary": 79.21,
-    "witnessed": 79.21,
+    "primary": 67.68,
+    "witnessed": 67.68,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "★ Karambit | Doppler (Factory New)",
-    "primary": 1494.02,
-    "witnessed": 1494.02,
+    "primary": 1495,
+    "witnessed": 1495,
     "devLog": 0,
     "ok": true
    },
    {
     "name": "★ M9 Bayonet | Doppler (Factory New)",
-    "primary": 1024.82,
-    "witnessed": 1024.82,
+    "primary": 1048,
+    "witnessed": 1048,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "★ Bayonet | Tiger Tooth (Factory New)",
+    "primary": 320.04,
+    "witnessed": 320.04,
+    "devLog": 0,
+    "ok": true
+   },
+   {
+    "name": "Operation Bravo Case",
+    "primary": 67.59,
+    "witnessed": 67.59,
     "devLog": 0,
     "ok": true
    }
